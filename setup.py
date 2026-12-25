@@ -3,7 +3,7 @@
 from distutils.core import setup
 
 setup(name='termextract',
-      version='0.10b',
+      version='0.10',
       description='Automatic Domain Terminology Extraction System',
       author='Maeda Akira',
       author_email='gs-web@itc.u-tokyo.ac.jp',
